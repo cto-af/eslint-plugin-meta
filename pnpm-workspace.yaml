@@ -1,5 +1,7 @@
 minimumReleaseAgeExclude:
-  - '@cto.af/generate-rules-table@2.0.2'
+  - '@cto.af/generate-rules-table@2.0.3'
+  - '@cto.af/ncurc@0.0.4'
+  - glob@15.0.17
 overrides:
-  glob: ~14.0.6
-  minimatch: ~11.0.9
+  glob: ~15.0.17
+  minimatch: ~11.0.28
